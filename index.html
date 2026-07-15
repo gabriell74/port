@@ -1,83 +1,152 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Gabriel Vivaldi Panjaitan — Portfolio</title>
-<meta name="description" content="Portofolio Gabriel Vivaldi Panjaitan, mahasiswa Teknologi Perangkat Lunak Politeknik Negeri Batam. Membangun sistem backend, aplikasi mobile, dan solusi IoT untuk menyelesaikan masalah nyata.">
+<title id="metaTitle">Gabriel Vivaldi Panjaitan — Portfolio</title>
+<meta id="metaDescription" name="description" content="Portfolio of Gabriel Vivaldi Panjaitan, a Software Engineering student at Politeknik Negeri Batam. Building backend systems, mobile apps, and IoT solutions for real-world problems.">
 <meta name="author" content="Gabriel Vivaldi Panjaitan">
-<meta property="og:title" content="Gabriel Vivaldi Panjaitan — Portfolio">
-<meta property="og:description" content="Portofolio mahasiswa Teknologi Perangkat Lunak Politeknik Negeri Batam: proyek backend, mobile, dan IoT.">
+<meta id="ogTitle" property="og:title" content="Gabriel Vivaldi Panjaitan — Portfolio">
+<meta id="ogDescription" property="og:description" content="Portfolio of a Software Engineering student at Politeknik Negeri Batam: backend, mobile, and IoT projects.">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Gabriel Vivaldi Panjaitan — Portfolio">
-<meta name="twitter:description" content="Portofolio mahasiswa Teknologi Perangkat Lunak Politeknik Negeri Batam: proyek backend, mobile, dan IoT.">
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%231A1A1A'/%3E%3Ctext x='50' y='68' font-family='Georgia,serif' font-size='60' font-weight='700' fill='%23FFFFFF' text-anchor='middle'%3EG%3C/text%3E%3C/svg%3E">
+<meta id="twitterTitle" name="twitter:title" content="Gabriel Vivaldi Panjaitan — Portfolio">
+<meta id="twitterDescription" name="twitter:description" content="Portfolio of a Software Engineering student at Politeknik Negeri Batam: backend, mobile, and IoT projects.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230091D4'/%3E%3Ctext x='50' y='68' font-family='Poppins,sans-serif' font-size='56' font-weight='700' fill='%23FFFFFF' text-anchor='middle'%3EG%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600;8..60,700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
   :root{
-    --ink:#1A1A1A;
-    --ink-soft:#5A5A5A;
-    --paper:#FFFFFF;
-    --paper-dim:#F2F2F2;
-    --line:#1A1A1A;
-    --accent:#1A1A1A;
-    --accent-soft:#E8E8E8;
+    --ink:#1F2328;
+    --ink-soft:#5B6169;
+    --paper:#F7F7F5;
+    --paper-dim:#EDEDEA;
+    --card:#FFFFFF;
+    --line:rgba(31,35,40,0.14);
+    --accent:#1F2328;
+    --accent-ink:#FFFFFF;
+    --accent-soft:#EDEDEA;
+    --shadow:0 2px 6px rgba(31,35,40,0.05), 0 14px 32px rgba(31,35,40,0.06);
+    --shadow-sm:0 1px 3px rgba(31,35,40,0.06);
     --poltek-blue:#0091D4;
     --prodi-blue:#0A2C5C;
+    --radius:10px;
+    --radius-sm:6px;
   }
 
   body {
-    --ink:#FFFFFF;
-    --ink-soft:#B8B8B8;
-    --paper:#0F0F0F;
-    --paper-dim:#1E1E1E;
-    --line:#FFFFFF;
-    --accent:#FFFFFF;
-    --accent-soft:#2A2A2A;
+    --ink:#EDEDEC;
+    --ink-soft:#A6ABB0;
+    --paper:#18191B;
+    --paper-dim:#212325;
+    --card:#232527;
+    --line:rgba(237,237,236,0.12);
+    --accent:#EDEDEC;
+    --accent-ink:#18191B;
+    --accent-soft:#212325;
+    --shadow:0 2px 8px rgba(0,0,0,0.28), 0 20px 40px rgba(0,0,0,0.32);
+    --shadow-sm:0 1px 4px rgba(0,0,0,0.3);
     --poltek-blue:#0091D4;
-    --prodi-blue:#0A2C5C;
-
-
+    --prodi-blue:#123A73;
   }
 
   body.white {
-    --ink:#1A1A1A;
-    --ink-soft:#5A5A5A;
-    --paper:#FFFFFF;
-    --paper-dim:#F2F2F2;
-    --line:#1A1A1A;
-    --accent:#1A1A1A;
-    --accent-soft:#E8E8E8;
+    --ink:#1F2328;
+    --ink-soft:#5B6169;
+    --paper:#F7F7F5;
+    --paper-dim:#EDEDEA;
+    --card:#FFFFFF;
+    --line:rgba(31,35,40,0.14);
+    --accent:#1F2328;
+    --accent-ink:#FFFFFF;
+    --accent-soft:#EDEDEA;
+    --shadow:0 2px 6px rgba(31,35,40,0.05), 0 14px 32px rgba(31,35,40,0.06);
+    --shadow-sm:0 1px 3px rgba(31,35,40,0.06);
     --poltek-blue:#0091D4;
     --prodi-blue:#0A2C5C;
   }
 
   body{transition:background 0.25s ease, color 0.25s ease;}
-  body *{transition:background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;}
+  body *{transition:background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;}
 
   .theme-toggle{
     position:fixed;
-    bottom:20px;
-    right:20px;
+    bottom:24px;
+    right:24px;
     z-index:100;
-    width:40px;
-    height:40px;
+    width:48px;
+    height:48px;
     border-radius:50%;
     cursor:pointer;
     transition:all 0.2s ease;
-    background:var(--ink);
-    border:1px solid var(--paper);
-    box-shadow:0 2px 8px rgba(0,0,0,0.15);
+    background:var(--accent);
+    border:none;
+    box-shadow:var(--shadow);
+    display:flex;
+    align-items:center;
+    justify-content:center;
   }
   .theme-toggle:hover{
-    transform:scale(1.05);
-    box-shadow:0 4px 12px rgba(0,0,0,0.2);
+    transform:translateY(-2px) scale(1.04);
   }
   .theme-toggle:active{
-    transform:scale(0.95);
+    transform:scale(0.94);
+  }
+  .theme-toggle svg{
+    width:20px;
+    height:20px;
+    stroke:var(--accent-ink);
+    fill:none;
+    stroke-width:2;
+    stroke-linecap:round;
+    stroke-linejoin:round;
+  }
+  .theme-toggle .icon-moon{display:none;}
+  body.white .theme-toggle .icon-sun{display:none;}
+  body.white .theme-toggle .icon-moon{display:block;}
+
+  /* Language switch — echoes the eyebrow pill already used in the hero,
+     so it reads as part of the same system rather than a bolted-on widget. */
+  .lang-toggle{
+    position:fixed;
+    bottom:24px;
+    left:24px;
+    z-index:100;
+    display:flex;
+    align-items:center;
+    gap:2px;
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:999px;
+    padding:4px;
+    box-shadow:var(--shadow);
+  }
+  .lang-option{
+    font-family:'Manrope', sans-serif;
+    font-weight:700;
+    font-size:11.5px;
+    letter-spacing:0.05em;
+    text-transform:uppercase;
+    color:var(--ink-soft);
+    background:transparent;
+    border:none;
+    border-radius:999px;
+    padding:8px 14px;
+    cursor:pointer;
+    line-height:1;
+  }
+  .lang-option:hover{
+    color:var(--ink);
+  }
+  .lang-option[aria-pressed="true"]{
+    background:var(--accent);
+    color:var(--accent-ink);
+  }
+  .lang-option:focus-visible,
+  .theme-toggle:focus-visible{
+    outline:2px solid var(--poltek-blue);
+    outline-offset:2px;
   }
 
   *{margin:0;padding:0;box-sizing:border-box;}
@@ -85,8 +154,8 @@
   html{scroll-behavior:smooth;}
 
   ::selection{
-    background:var(--ink);
-    color:var(--paper);
+    background:var(--accent-soft);
+    color:var(--ink);
   }
 
   body{
@@ -97,6 +166,8 @@
     -webkit-font-smoothing:antialiased;
   }
 
+  a{color:inherit;}
+
   .container{
     max-width:1080px;
     margin:0 auto;
@@ -104,48 +175,69 @@
   }
 
   .hero{
-    border-bottom:1px solid var(--ink);
+    background:var(--paper-dim);
   }
   .hero-inner{
-    padding:64px 0 40px;
+    padding:88px 0 56px;
+    position:relative;
+  }
+  .eyebrow{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    font-family:'Manrope', sans-serif;
+    font-weight:700;
+    font-size:12.5px;
+    letter-spacing:0.06em;
+    text-transform:uppercase;
+    color:var(--accent);
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:999px;
+    padding:8px 16px 8px 12px;
+    box-shadow:var(--shadow-sm);
+    margin-bottom:22px;
   }
   h1.name{
-    font-family:'Playfair Display', serif;
-    font-weight:700;
-    font-size:clamp(40px, 7vw, 76px);
-    line-height:1.05;
+    font-family:'Fraunces', serif;
+    font-weight:600;
+    font-size:clamp(38px, 6.4vw, 68px);
+    line-height:1.08;
     letter-spacing:-0.01em;
-    max-width:14ch;
+    max-width:15ch;
   }
   .role{
     font-family:'Source Serif 4', serif;
-    font-size:clamp(18px,2.4vw,24px);
+    font-size:clamp(17px,2.2vw,21px);
     color:var(--ink-soft);
-    margin-top:14px;
-    max-width:40ch;
+    margin-top:18px;
+    max-width:42ch;
   }
 
   .specsheet{
-    margin-top:48px;
-    border:1px solid var(--ink);
+    margin-top:44px;
+    border-radius:var(--radius);
+    background:var(--card);
+    box-shadow:var(--shadow);
+    overflow:hidden;
+    border:1px solid var(--line);
   }
   .specsheet-row{
     display:grid;
-    grid-template-columns:200px 1fr;
-    border-top:1px solid var(--ink);
+    grid-template-columns:190px 1fr;
+    border-top:1px solid var(--line);
   }
   .specsheet-row:first-child{border-top:none;}
   .specsheet-row > div{
-    padding:14px 20px;
+    padding:16px 22px;
   }
   .specsheet-row .label{
-    font-family:'IBM Plex Mono', monospace;
-    font-size:11px;
-    letter-spacing:0.18em;
-    text-transform:uppercase;
-    color:var(--ink-soft);
-    border-right:1px solid var(--ink);
-    background:var(--paper-dim);
+    font-family:'Manrope', sans-serif;
+    font-weight:700;
+    font-size:12px;
+    letter-spacing:0.05em;
+    color:var(--accent);
+    background:var(--accent-soft);
   }
   .specsheet-row .value{
     font-size:15px;
@@ -153,10 +245,8 @@
   .specsheet-row .value strong{font-weight:600;}
 
   section{
-    padding:64px 0;
-    border-bottom:1px solid var(--ink);
+    padding:72px 0;
   }
-  section:last-of-type{border-bottom:none;}
 
   .section-head{
     display:flex;
@@ -167,114 +257,110 @@
     flex-wrap:wrap;
   }
   .section-head h2{
-    font-family:'Playfair Display', serif;
-    font-weight:700;
-    font-size:clamp(28px,4vw,40px);
+    font-family:'Fraunces', serif;
+    font-weight:600;
+    font-size:clamp(26px,3.6vw,36px);
   }
   .section-head .tag{
-    font-family:'IBM Plex Mono', monospace;
+    font-family:'Manrope', sans-serif;
+    font-weight:700;
     font-size:12px;
-    letter-spacing:0.18em;
+    letter-spacing:0.05em;
     text-transform:uppercase;
-    color:var(--paper);
-    background:var(--ink);
-    border:1px solid var(--ink);
-    padding:6px 12px;
+    color:var(--accent);
+    background:var(--accent-soft);
+    border-radius:999px;
+    padding:8px 16px;
     white-space:nowrap;
   }
 
-  .skills-grid{
-    display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
-    gap:0;
-    border:1px solid var(--ink);
-  }
-  .skill-card{
-    padding:28px 24px;
-    border-right:1px solid var(--ink);
-    border-bottom:1px solid var(--ink);
-  }
-  .skill-card:last-child{border-right:none;}
-  @media (max-width:760px){
-    .skill-card{border-right:none;}
-  }
-  .skill-card .num{
-    font-family:'IBM Plex Mono', monospace;
-    font-size:12px;
-    color:var(--ink);
-    letter-spacing:0.18em;
-  }
-  .skill-card h3{
-    font-family:'Playfair Display', serif;
-    font-size:21px;
+  .stack{
+    margin-top:30px;
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+    font-family:'Manrope', sans-serif;
+    font-size:12.5px;
     font-weight:600;
-    margin:10px 0 14px;
+    color:var(--ink);
   }
-  .skill-card ul{
-    list-style:none;
-    font-size:14px;
+  .stack span{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:999px;
+    padding:7px 16px;
+    box-shadow:var(--shadow-sm);
+  }
+
+  #skills .container > div:last-child p{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:var(--radius-sm);
+    padding:22px 24px;
+    box-shadow:var(--shadow-sm);
+  }
+  #skills .container > div:last-child{
+    max-width:70ch;
+    display:flex;
+    flex-direction:column;
+    gap:16px;
+    font-size:16px;
     color:var(--ink-soft);
   }
-  .skill-card li{
-    padding:6px 0;
-    border-top:1px dashed rgba(26,26,26,0.25);
+
+  .project-list{
     display:flex;
-    justify-content:space-between;
-    gap:12px;
-  }
-  .skill-card li:first-child{border-top:none;}
-  .skill-card li span:last-child{
-    font-family:'IBM Plex Mono', monospace;
-    font-size:11px;
-    color:var(--ink);
+    flex-direction:column;
+    gap:20px;
   }
 
   .project{
     display:grid;
-    grid-template-columns:120px 1fr;
-    gap:32px;
-    padding:32px 0;
-    border-top:1px solid var(--ink);
-    position:relative;
+    grid-template-columns:76px 1fr;
+    gap:26px;
+    padding:30px 28px;
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+    box-shadow:var(--shadow-sm);
+    align-items:start;
   }
-  .project:first-child{border-top:none;}
   @media (max-width:700px){
-    .project{grid-template-columns:1fr;gap:14px;}
+    .project{grid-template-columns:1fr;gap:16px;}
   }
 
   .project-meta{
-    font-family:'IBM Plex Mono', monospace;
-    font-size:12px;
-    letter-spacing:0.1em;
-    color:var(--ink-soft);
-  }
-  .project-meta .file-no{
-    font-size:34px;
-    font-family:'Playfair Display', serif;
-    font-weight:700;
-    color:var(--ink);
-    display:block;
-    line-height:1;
-    margin-bottom:8px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    width:56px;
+    height:56px;
+    border-radius:50%;
+    background:var(--accent-soft);
+    color:var(--accent);
+    font-family:'Manrope', sans-serif;
+    font-weight:800;
+    font-size:18px;
   }
 
   .project-body h3{
-    font-family:'Playfair Display', serif;
-    font-size:24px;
+    font-family:'Fraunces', serif;
+    font-size:22px;
     font-weight:600;
-    margin-bottom:6px;
+    margin-bottom:8px;
   }
   .project-body .role-tag{
-    font-family:'IBM Plex Mono', monospace;
+    font-family:'Manrope', sans-serif;
+    font-weight:700;
     font-size:11px;
-    letter-spacing:0.16em;
+    letter-spacing:0.05em;
     text-transform:uppercase;
-    color:var(--ink);
-    border:1px solid var(--ink);
-    padding:3px 10px;
+    color:var(--accent);
+    border:1px solid var(--accent);
+    border-radius:999px;
+    padding:4px 12px;
     display:inline-block;
     margin-bottom:14px;
-    background:var(--accent-soft);
   }
   .project-body p{
     color:var(--ink-soft);
@@ -308,8 +394,8 @@
     background:var(--prodi-blue);
   }
   .edu-card h3{
-    font-family:'Playfair Display', serif;
-    font-size:24px;
+    font-family:'Fraunces', serif;
+    font-size:22px;
     font-weight:600;
   }
   .edu-card p{
@@ -318,9 +404,10 @@
     opacity:0.92;
   }
   .edu-period{
-    font-family:'IBM Plex Mono', monospace;
+    font-family:'Manrope', sans-serif;
+    font-weight:700;
     font-size:12px;
-    letter-spacing:0.16em;
+    letter-spacing:0.05em;
     text-transform:uppercase;
     color:#FFFFFF;
     background:var(--poltek-blue);
@@ -334,6 +421,17 @@
     .edu-period{border-left:none;border-top:1px solid var(--ink);justify-content:flex-start;}
   }
 
+  .contact{
+    background:var(--paper-dim);
+    border-radius:var(--radius);
+    margin:0 32px;
+    max-width:1016px;
+    margin-inline:auto;
+    padding:56px 40px !important;
+  }
+  @media (max-width:640px){
+    .contact{padding:40px 24px !important;margin:0 16px;}
+  }
   .contact-inner{
     display:flex;
     justify-content:space-between;
@@ -342,70 +440,46 @@
     gap:32px;
   }
   .contact h2{
-    font-family:'Playfair Display', serif;
-    font-size:clamp(32px,5vw,56px);
-    font-weight:700;
+    font-family:'Fraunces', serif;
+    font-size:clamp(28px,4.4vw,44px);
+    font-weight:600;
     max-width:14ch;
-    line-height:1.1;
+    line-height:1.15;
   }
   .contact-links{
     display:flex;
     flex-direction:column;
-    gap:10px;
-    font-family:'IBM Plex Mono', monospace;
-    font-size:14px;
+    gap:12px;
+    font-family:'Manrope', sans-serif;
+    font-weight:600;
+    font-size:14.5px;
   }
   .contact-links a{
     color:var(--ink);
     text-decoration:none;
-    border-bottom:1px solid var(--ink);
-    padding-bottom:2px;
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:999px;
+    padding:10px 18px;
+    box-shadow:var(--shadow-sm);
+    display:inline-flex;
+    width:fit-content;
+  }
+  .contact-links a:hover{
+    color:var(--accent);
   }
 
   footer{
-    padding:24px 0 40px;
-    font-family:'IBM Plex Mono', monospace;
-    font-size:11px;
-    letter-spacing:0.14em;
-    text-transform:uppercase;
+    padding:32px 0 48px;
+    font-family:'Manrope', sans-serif;
+    font-weight:600;
+    font-size:12px;
+    letter-spacing:0.03em;
     color:var(--ink-soft);
     display:flex;
     justify-content:space-between;
     flex-wrap:wrap;
     gap:8px;
-  }
-
-  .stack{
-    margin-top:28px;
-    display:flex;
-    flex-wrap:wrap;
-    gap:8px 10px;
-    font-family:'IBM Plex Mono', monospace;
-    font-size:11px;
-    letter-spacing:0.1em;
-    text-transform:uppercase;
-    color:var(--ink-soft);
-  }
-  .stack span{
-    background:var(--ink);
-    color:var(--paper);
-    border:1px solid var(--ink);
-    padding:4px 10px;
-  }
-
-  .big-name{
-    user-select:none;
-    -webkit-user-select:none;
-    -moz-user-select:none;
-    text-align:center;
-    font-family:'Playfair Display', serif;
-    font-weight:700;
-    line-height:0.9;
-    color:var(--ink);
-    padding:40px 16px 20px;
-    font-size:clamp(48px, 13vw, 160px);
-    letter-spacing:-0.01em;
-    word-break:break-word;
   }
 
   .fade-in{
@@ -425,25 +499,32 @@
   @media (max-width:780px){
     .container{padding:0 24px;}
     h1.name{max-width:none;}
-    .project{grid-template-columns:90px 1fr;gap:20px;}
   }
 
   @media (max-width:600px){
     .container{padding:0 18px;}
-    .hero-inner{padding:40px 0 32px;}
-    section{padding:44px 0;}
+    .hero-inner{padding:56px 0 40px;}
+    section{padding:48px 0;}
     .section-head{flex-direction:column;align-items:flex-start;gap:10px;}
-    .project{grid-template-columns:1fr;gap:14px;padding:24px 0;}
-    .project-meta .file-no{font-size:28px;}
-    .edu-card{padding:24px;}
+    .project{padding:22px 20px;}
+    .edu-card{padding:0;}
     .contact-inner{align-items:flex-start;}
     .contact-links{width:100%;}
+    .contact-links a{width:100%;}
     footer{flex-direction:column;}
     .theme-toggle{
-      width:36px;
-      height:36px;
-      bottom:16px;
-      right:16px;
+      width:42px;
+      height:42px;
+      bottom:18px;
+      right:18px;
+    }
+    .lang-toggle{
+      bottom:18px;
+      left:18px;
+    }
+    .lang-option{
+      padding:7px 11px;
+      font-size:11px;
     }
   }
 </style>
@@ -453,9 +534,9 @@
 <header class="hero">
   <div class="container hero-inner">
     <h1 class="name">Gabriel Vivaldi Panjaitan</h1>
-    <p class="role">Membantu mengubah masalah sehari-hari menjadi solusi yang berjalan dengan baik dan mudah digunakan.</p>
+    <p class="role" data-i18n="heroRole1">Helping turn everyday problems into solutions that work well and are easy to use.</p>
 
-    <p class="role" style="margin-top:20px;">Sejak berkuliah di Politeknik Negeri Batam, Program Studi Teknologi Perangkat Lunak (2024–sekarang), berbagai masalah nyata di lapangan dijadikan kesempatan untuk mencari cara terbaik menyelesaikannya. Setiap proyek dikerjakan dengan pendekatan yang sama — memahami dulu apa yang sebenarnya dibutuhkan, lalu membangun solusinya hingga benar-benar bisa digunakan.</p>
+    <p class="role" style="margin-top:20px;" data-i18n="heroRole2">Since studying at Politeknik Negeri Batam, Software Engineering study program (2024–present), real problems encountered along the way have become opportunities to find the best way to solve them. Every project follows the same approach — understanding what's actually needed first, then building the solution until it's genuinely usable.</p>
 
     <div class="stack">
       <span>PHP / Laravel</span>
@@ -470,13 +551,13 @@
 <section id="skills" class="fade-in">
   <div class="container">
     <div class="section-head">
-      <h2>Apa yang Bisa Dibantu</h2>
+      <h2 data-i18n="skillsH2">What I Can Help With</h2>
     </div>
 
-    <div style="max-width:68ch;display:flex;flex-direction:column;gap:18px;font-size:16px;color:var(--ink-soft);">
-      <p>Proses yang masih berjalan manual dan rawan kesalahan dapat ditata ulang menjadi sistem yang lebih rapi, tercatat, dan mudah dipantau.</p>
-      <p>Untuk pekerjaan yang perlu dilakukan langsung dari lapangan, tersedia aplikasi yang praktis digunakan dari ponsel, sehingga tidak perlu repot kembali ke komputer.</p>
-      <p>Untuk kebutuhan yang lebih kompleks, data dari berbagai sumber dapat digabungkan untuk membantu pengambilan keputusan yang lebih tepat.</p>
+    <div>
+      <p data-i18n="skillsP1">Manual, error-prone processes can be reworked into systems that are tidier, properly logged, and easy to monitor.</p>
+      <p data-i18n="skillsP2">For work that needs to happen right in the field, there's a mobile app built to be practical from a phone, so there's no need to head back to a computer.</p>
+      <p data-i18n="skillsP3">For more complex needs, data from multiple sources can be combined to support better, more accurate decisions.</p>
     </div>
   </div>
 </section>
@@ -484,57 +565,45 @@
 <section id="projects">
   <div class="container">
     <div class="section-head">
-      <h2>Proyek Kuliah</h2>
-      <div class="tag">Semester 01 — 04</div>
+      <h2 data-i18n="projectsH2">Academic Projects</h2>
+      <div class="tag" data-i18n="projectsTag">Semester 01 — 04</div>
     </div>
 
     <div class="project-list">
 
       <div class="project fade-in">
-        <div class="project-meta">
-          <span class="file-no">01</span>
-          Semester 1
-        </div>
+        <div class="project-meta">01</div>
         <div class="project-body">
-          <h3>Sistem Pengelolaan Stok Gudang</h3>
+          <h3 data-i18n="p1H3">Warehouse Inventory Management System</h3>
           <span class="role-tag">Backend</span>
-          <p>Awalnya stok gudang dicatat manual sehingga sering terjadi selisih dan sulit ditelusuri. Dibangun sistem backend yang mencatat setiap barang masuk dan keluar, menyimpan histori transaksi, dan menyajikan ringkasan stok terkini secara otomatis.</p>
+          <p data-i18n="p1P">Warehouse stock used to be tracked by hand, which meant frequent discrepancies that were hard to trace. Built a backend system that logs every item in and out, keeps a full transaction history, and generates an up-to-date stock summary automatically.</p>
         </div>
       </div>
 
       <div class="project fade-in">
-        <div class="project-meta">
-          <span class="file-no">02</span>
-          Semester 2
-        </div>
+        <div class="project-meta">02</div>
         <div class="project-body">
-          <h3>Sistem Penanganan Komplain Bandara</h3>
+          <h3 data-i18n="p2H3">Airport Complaint Handling System</h3>
           <span class="role-tag">Backend</span>
-          <p>Pengaduan di bandara sering tidak jelas statusnya dan lambat ditangani petugas. Dibangun sistem web yang menerima dan meneruskan laporan, mengelola status penyelesaiannya, serta mengirim notifikasi ke petugas terkait.</p>
+          <p data-i18n="p2P">Complaints at the airport often had unclear status and were slow to reach the right staff. Built a web system that receives and routes reports, tracks resolution status, and notifies the relevant staff automatically.</p>
         </div>
       </div>
 
       <div class="project fade-in">
-        <div class="project-meta">
-          <span class="file-no">03</span>
-          Semester 3
-        </div>
+        <div class="project-meta">03</div>
         <div class="project-body">
-          <h3>Aplikasi Eco Enzyme</h3>
+          <h3 data-i18n="p3H3">Eco Enzyme App</h3>
           <span class="role-tag">Fullstack · Mobile</span>
-          <p>Proses fermentasi eco enzyme dari sampah organik sulit dipantau dan hasilnya jarang tercatat rapi. Dibangun aplikasi mobile yang membantu pengguna memantau tahapan fermentasi dan mencatat hasil produksi langsung dari ponsel.</p>
+          <p data-i18n="p3P">The fermentation process behind eco enzyme, made from organic waste, was hard to track and results were rarely recorded properly. Built a mobile app that helps users monitor fermentation stages and log production results straight from their phone.</p>
         </div>
       </div>
 
       <div class="project fade-in">
-        <div class="project-meta">
-          <span class="file-no">04</span>
-          Semester 4
-        </div>
+        <div class="project-meta">04</div>
         <div class="project-body">
-          <h3>AI-Based Selective Mating — Smart Breeding</h3>
+          <h3 data-i18n="p4H3">AI-Based Selective Mating — Smart Breeding</h3>
           <span class="role-tag">Fullstack · IoT · ML</span>
-          <p>Pemilihan pasangan domba untuk perkawinan masih mengandalkan perkiraan, sehingga mutu genetik sulit ditingkatkan secara konsisten. Dikembangkan sistem yang menggabungkan data sensor IoT dan machine learning untuk merekomendasikan pasangan terbaik berdasarkan data nyata.</p>
+          <p data-i18n="p4P">Choosing sheep breeding pairs used to rely on guesswork, making it hard to consistently improve genetic quality. Developed a system that combines IoT sensor data with machine learning to recommend the best pairings based on real data.</p>
         </div>
       </div>
 
@@ -545,8 +614,8 @@
 <section id="education" class="fade-in">
   <div class="container">
     <div class="section-head">
-      <h2>Pendidikan</h2>
-      <div class="tag">Riwayat Akademik</div>
+      <h2 data-i18n="eduH2">Education</h2>
+      <div class="tag" data-i18n="eduTag">Academic History</div>
     </div>
 
     <div class="edu-card">
@@ -555,17 +624,17 @@
           <h3>Politeknik Negeri Batam</h3>
         </div>
         <div class="edu-block prodi">
-          <p>Program Studi Teknologi Perangkat Lunak (Software Engineering)</p>
+          <p data-i18n="eduProdi">Software Engineering Study Program</p>
         </div>
       </div>
-      <div class="edu-period">2024 — Sekarang</div>
+      <div class="edu-period" data-i18n="eduPeriod">2024 — Present</div>
     </div>
   </div>
 </section>
 
 <section id="contact" class="contact fade-in">
   <div class="container contact-inner">
-    <h2>Mari berdiskusi tentang proyek atau kolaborasi.</h2>
+    <h2 data-i18n="contactH2">Let's talk about a project or collaboration.</h2>
     <div class="contact-links">
       <a href="mailto:gabrielvivaldi07@email.com">gabrielvivaldi07@email.com</a>
       <a href="https://github.com/gabriell74" target="_blank" rel="noopener">github.com/gabriell74</a>
@@ -576,10 +645,18 @@
 
 <footer class="container">
   <span>© 2026 Gabriel Vivaldi Panjaitan</span>
-  <span>Politeknik Negeri Batam — Teknologi Perangkat Lunak</span>
+  <span data-i18n="footerTagline">Politeknik Negeri Batam — Software Engineering</span>
 </footer>
 
-<button class="theme-toggle" id="themeToggle" aria-label="Toggle tema"></button>
+<button class="theme-toggle" id="themeToggle" data-i18n-aria="themeToggleAria" aria-label="Toggle theme">
+  <svg class="icon-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg>
+  <svg class="icon-moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z"></path></svg>
+</button>
+
+<div class="lang-toggle" id="langToggle" role="group" data-i18n-aria="langToggleAria" aria-label="Language switch">
+  <button class="lang-option" data-lang="en" aria-pressed="true">EN</button>
+  <button class="lang-option" data-lang="id" aria-pressed="false">ID</button>
+</div>
 
 <script>
   (function() {
@@ -624,6 +701,117 @@
     }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
 
     fadeEls.forEach(el => observer.observe(el));
+  })();
+
+  (function() {
+    const translations = {
+      en: {
+        heroRole1: "Helping turn everyday problems into solutions that work well and are easy to use.",
+        heroRole2: "Since studying at Politeknik Negeri Batam, Software Engineering study program (2024–present), real problems encountered along the way have become opportunities to find the best way to solve them. Every project follows the same approach — understanding what's actually needed first, then building the solution until it's genuinely usable.",
+        skillsH2: "What I Can Help With",
+        skillsP1: "Manual, error-prone processes can be reworked into systems that are tidier, properly logged, and easy to monitor.",
+        skillsP2: "For work that needs to happen right in the field, there's a mobile app built to be practical from a phone, so there's no need to head back to a computer.",
+        skillsP3: "For more complex needs, data from multiple sources can be combined to support better, more accurate decisions.",
+        projectsH2: "Academic Projects",
+        projectsTag: "Semester 01 — 04",
+        p1H3: "Warehouse Inventory Management System",
+        p1P: "Warehouse stock used to be tracked by hand, which meant frequent discrepancies that were hard to trace. Built a backend system that logs every item in and out, keeps a full transaction history, and generates an up-to-date stock summary automatically.",
+        p2H3: "Airport Complaint Handling System",
+        p2P: "Complaints at the airport often had unclear status and were slow to reach the right staff. Built a web system that receives and routes reports, tracks resolution status, and notifies the relevant staff automatically.",
+        p3H3: "Eco Enzyme App",
+        p3P: "The fermentation process behind eco enzyme, made from organic waste, was hard to track and results were rarely recorded properly. Built a mobile app that helps users monitor fermentation stages and log production results straight from their phone.",
+        p4H3: "AI-Based Selective Mating — Smart Breeding",
+        p4P: "Choosing sheep breeding pairs used to rely on guesswork, making it hard to consistently improve genetic quality. Developed a system that combines IoT sensor data with machine learning to recommend the best pairings based on real data.",
+        eduH2: "Education",
+        eduTag: "Academic History",
+        eduProdi: "Software Engineering Study Program",
+        eduPeriod: "2024 — Present",
+        contactH2: "Let's talk about a project or collaboration.",
+        footerTagline: "Politeknik Negeri Batam — Software Engineering",
+        themeToggleAria: "Toggle theme",
+        langToggleAria: "Language switch",
+        metaTitle: "Gabriel Vivaldi Panjaitan — Portfolio",
+        metaDescription: "Portfolio of Gabriel Vivaldi Panjaitan, a Software Engineering student at Politeknik Negeri Batam. Building backend systems, mobile apps, and IoT solutions for real-world problems.",
+        ogDescription: "Portfolio of a Software Engineering student at Politeknik Negeri Batam: backend, mobile, and IoT projects."
+      },
+      id: {
+        heroRole1: "Membantu mengubah masalah sehari-hari menjadi solusi yang berjalan dengan baik dan mudah digunakan.",
+        heroRole2: "Sejak berkuliah di Politeknik Negeri Batam, Program Studi Teknologi Perangkat Lunak (2024–sekarang), berbagai masalah nyata di lapangan dijadikan kesempatan untuk mencari cara terbaik menyelesaikannya. Setiap proyek dikerjakan dengan pendekatan yang sama — memahami dulu apa yang sebenarnya dibutuhkan, lalu membangun solusinya hingga benar-benar bisa digunakan.",
+        skillsH2: "Apa yang Bisa Dibantu",
+        skillsP1: "Proses yang masih berjalan manual dan rawan kesalahan dapat ditata ulang menjadi sistem yang lebih rapi, tercatat, dan mudah dipantau.",
+        skillsP2: "Untuk pekerjaan yang perlu dilakukan langsung dari lapangan, tersedia aplikasi yang praktis digunakan dari ponsel, sehingga tidak perlu repot kembali ke komputer.",
+        skillsP3: "Untuk kebutuhan yang lebih kompleks, data dari berbagai sumber dapat digabungkan untuk membantu pengambilan keputusan yang lebih tepat.",
+        projectsH2: "Proyek Kuliah",
+        projectsTag: "Semester 01 — 04",
+        p1H3: "Sistem Pengelolaan Stok Gudang",
+        p1P: "Awalnya stok gudang dicatat manual sehingga sering terjadi selisih dan sulit ditelusuri. Dibangun sistem backend yang mencatat setiap barang masuk dan keluar, menyimpan histori transaksi, dan menyajikan ringkasan stok terkini secara otomatis.",
+        p2H3: "Sistem Penanganan Komplain Bandara",
+        p2P: "Pengaduan di bandara sering tidak jelas statusnya dan lambat ditangani petugas. Dibangun sistem web yang menerima dan meneruskan laporan, mengelola status penyelesaiannya, serta mengirim notifikasi ke petugas terkait.",
+        p3H3: "Aplikasi Eco Enzyme",
+        p3P: "Proses fermentasi eco enzyme dari sampah organik sulit dipantau dan hasilnya jarang tercatat rapi. Dibangun aplikasi mobile yang membantu pengguna memantau tahapan fermentasi dan mencatat hasil produksi langsung dari ponsel.",
+        p4H3: "AI-Based Selective Mating — Smart Breeding",
+        p4P: "Pemilihan pasangan domba untuk perkawinan masih mengandalkan perkiraan, sehingga mutu genetik sulit ditingkatkan secara konsisten. Dikembangkan sistem yang menggabungkan data sensor IoT dan machine learning untuk merekomendasikan pasangan terbaik berdasarkan data nyata.",
+        eduH2: "Pendidikan",
+        eduTag: "Riwayat Akademik",
+        eduProdi: "Program Studi Teknologi Perangkat Lunak (Software Engineering)",
+        eduPeriod: "2024 — Sekarang",
+        contactH2: "Mari berdiskusi tentang proyek atau kolaborasi.",
+        footerTagline: "Politeknik Negeri Batam — Teknologi Perangkat Lunak",
+        themeToggleAria: "Ganti tema",
+        langToggleAria: "Ganti bahasa",
+        metaTitle: "Gabriel Vivaldi Panjaitan — Portofolio",
+        metaDescription: "Portofolio Gabriel Vivaldi Panjaitan, mahasiswa Teknologi Perangkat Lunak Politeknik Negeri Batam. Membangun sistem backend, aplikasi mobile, dan solusi IoT untuk menyelesaikan masalah nyata.",
+        ogDescription: "Portofolio mahasiswa Teknologi Perangkat Lunak Politeknik Negeri Batam: proyek backend, mobile, dan IoT."
+      }
+    };
+
+    const textEls = document.querySelectorAll('[data-i18n]');
+    const ariaEls = document.querySelectorAll('[data-i18n-aria]');
+    const langButtons = document.querySelectorAll('.lang-option');
+    const metaTitleEl = document.getElementById('metaTitle');
+    const metaDescEl = document.getElementById('metaDescription');
+    const ogTitleEl = document.getElementById('ogTitle');
+    const ogDescEl = document.getElementById('ogDescription');
+    const twitterTitleEl = document.getElementById('twitterTitle');
+    const twitterDescEl = document.getElementById('twitterDescription');
+
+    function applyLang(lang) {
+      const dict = translations[lang] || translations.en;
+
+      textEls.forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (dict[key]) el.textContent = dict[key];
+      });
+
+      ariaEls.forEach(el => {
+        const key = el.getAttribute('data-i18n-aria');
+        if (dict[key]) el.setAttribute('aria-label', dict[key]);
+      });
+
+      langButtons.forEach(btn => {
+        btn.setAttribute('aria-pressed', btn.getAttribute('data-lang') === lang ? 'true' : 'false');
+      });
+
+      document.documentElement.lang = lang;
+      if (metaTitleEl) metaTitleEl.textContent = dict.metaTitle;
+      if (ogTitleEl) ogTitleEl.setAttribute('content', dict.metaTitle);
+      if (twitterTitleEl) twitterTitleEl.setAttribute('content', dict.metaTitle);
+      if (metaDescEl) metaDescEl.setAttribute('content', dict.metaDescription);
+      if (ogDescEl) ogDescEl.setAttribute('content', dict.ogDescription);
+      if (twitterDescEl) twitterDescEl.setAttribute('content', dict.ogDescription);
+
+      localStorage.setItem('lang', lang);
+    }
+
+    const savedLang = localStorage.getItem('lang');
+    const initialLang = savedLang === 'id' ? 'id' : 'en';
+    applyLang(initialLang);
+
+    langButtons.forEach(btn => {
+      btn.addEventListener('click', function() {
+        applyLang(btn.getAttribute('data-lang'));
+      });
+    });
   })();
 </script>
 </body>
