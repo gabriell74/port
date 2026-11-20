@@ -1,718 +1,539 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title id="metaTitle">Gabriel Vivaldi Panjaitan</title>
-<meta id="metaDescription" name="description" content="Gabriel Vivaldi Panjaitan — Mahasiswa Teknologi Rekayasa Perangkat Lunak Politeknik Negeri Batam. Membangun sistem backend, aplikasi mobile, dan integrasi IoT.">
-<meta name="author" content="Gabriel Vivaldi Panjaitan">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<!-- Open Graph / Social Media Preview (WhatsApp, LinkedIn, Facebook) -->
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://gabrielvivaldi.dev/">
-<meta id="ogTitle" property="og:title" content="Gabriel Vivaldi Panjaitan">
-<meta id="ogDescription" property="og:description" content="Mahasiswa Teknologi Rekayasa Perangkat Lunak Politeknik Negeri Batam. Membangun sistem backend, aplikasi mobile, dan solusi IoT.">
-<meta property="og:image" content="og-image.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
+  <title id="metaTitle">Gabriel Vivaldi Panjaitan — Backend-focused Software Engineer</title>
+  <meta id="metaDescription" name="description" content="Portfolio of Gabriel Vivaldi Panjaitan, Software Engineering student at Politeknik Negeri Batam.">
+  <meta name="author" content="Gabriel Vivaldi Panjaitan">
+  <link rel="canonical" href="https://gabriell74.github.io/port/">
 
-<!-- Twitter Card -->
-<meta name="twitter:card" content="summary_large_image">
-<meta id="twitterTitle" name="twitter:title" content="Gabriel Vivaldi Panjaitan">
-<meta id="twitterDescription" name="twitter:description" content="Mahasiswa Teknologi Rekayasa Perangkat Lunak Politeknik Negeri Batam. Membangun sistem backend, aplikasi mobile, dan solusi IoT.">
-<meta name="twitter:image" content="og-image.png">
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23EAF2F8'/%3E%3Ccircle cx='50' cy='32' r='14' fill='%230A2C5C'/%3E%3Ccircle cx='50' cy='68' r='14' fill='%230A2C5C'/%3E%3Ccircle cx='32' cy='50' r='14' fill='%230A2C5C'/%3E%3Ccircle cx='68' cy='50' r='14' fill='%230A2C5C'/%3E%3Ccircle cx='50' cy='50' r='10' fill='%23C59B27'/%3E%3Ccircle cx='50' cy='50' r='4' fill='%23EAF2F8'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<style>
-  :root{
-    --ink:#1F2328;
-    --ink-soft:#5B6169;
-    --paper:#F7F7F5;
-    --paper-dim:#EDEDEA;
-    --card:#FFFFFF;
-    --line:rgba(31,35,40,0.14);
-    --accent:#1F2328;
-    --accent-ink:#FFFFFF;
-    --accent-soft:#EDEDEA;
-    --shadow:0 2px 6px rgba(31,35,40,0.05), 0 14px 32px rgba(31,35,40,0.06);
-    --shadow-sm:0 1px 3px rgba(31,35,40,0.06);
-    --poltek-blue:#0091D4;
-    --prodi-blue:#0A2C5C;
-    --radius:10px;
-    --radius-sm:6px;
-  }
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
 
-  body.dark {
-    --ink:#EDEDEC;
-    --ink-soft:#A6ABB0;
-    --paper:#18191B;
-    --paper-dim:#212325;
-    --card:#232527;
-    --line:rgba(237,237,236,0.12);
-    --accent:#EDEDEC;
-    --accent-ink:#18191B;
-    --accent-soft:#212325;
-    --shadow:0 2px 8px rgba(0,0,0,0.28), 0 20px 40px rgba(0,0,0,0.32);
-    --shadow-sm:0 1px 4px rgba(0,0,0,0.3);
-    --poltek-blue:#0091D4;
-    --prodi-blue:#123A73;
-  }
+  <!-- Open Graph / Social Media Preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://gabriell74.github.io/port/">
+  <meta id="ogTitle" property="og:title" content="Gabriel Vivaldi Panjaitan — Backend-focused Software Engineer">
+  <meta id="ogDescription" property="og:description" content="Backend-focused Software Engineer. Systems, database design, and web infrastructure.">
+  <meta property="og:image" content="https://gabriell74.github.io/port/assets/og-image.svg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
 
-  body{
-    transition:background 0.25s ease, color 0.25s ease;
-    background:var(--paper);
-    color:var(--ink);
-    font-family:'Source Serif 4', serif;
-    line-height:1.75;
-    -webkit-font-smoothing:antialiased;
-  }
-  body *{transition:background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;}
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta id="twitterTitle" name="twitter:title" content="Gabriel Vivaldi Panjaitan — Backend-focused Software Engineer">
+  <meta id="twitterDescription" name="twitter:description" content="Backend-focused Software Engineer. Systems, database design, and web infrastructure.">
+  <meta name="twitter:image" content="https://gabriell74.github.io/port/assets/og-image.svg">
 
-  .theme-toggle{
-    position:fixed;
-    bottom:24px;
-    right:24px;
-    z-index:100;
-    width:48px;
-    height:48px;
-    border-radius:50%;
-    cursor:pointer;
-    transition:all 0.2s ease;
-    background:var(--accent);
-    border:none;
-    box-shadow:var(--shadow);
-    display:flex;
-    align-items:center;
-    justify-content:center;
-  }
-  .theme-toggle:hover{
-    transform:translateY(-2px) scale(1.04);
-  }
-  .theme-toggle:active{
-    transform:scale(0.94);
-  }
-  .theme-toggle svg{
-    width:20px;
-    height:20px;
-    stroke:var(--accent-ink);
-    fill:none;
-    stroke-width:2;
-    stroke-linecap:round;
-    stroke-linejoin:round;
-  }
-  .theme-toggle .icon-sun{display:none;}
-  .theme-toggle .icon-moon{display:block;}
-  body.dark .theme-toggle .icon-sun{display:block;}
-  body.dark .theme-toggle .icon-moon{display:none;}
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
 
-  .lang-toggle{
-    position:fixed;
-    bottom:24px;
-    left:24px;
-    z-index:100;
-    display:flex;
-    align-items:center;
-    gap:2px;
-    background:var(--card);
-    border:1px solid var(--line);
-    border-radius:999px;
-    padding:4px;
-    box-shadow:var(--shadow);
-  }
-  .lang-option{
-    font-family:'Manrope', sans-serif;
-    font-weight:700;
-    font-size:11.5px;
-    letter-spacing:0.05em;
-    text-transform:uppercase;
-    color:var(--ink-soft);
-    background:transparent;
-    border:none;
-    border-radius:999px;
-    padding:8px 14px;
-    cursor:pointer;
-    line-height:1;
-  }
-  .lang-option:hover{
-    color:var(--ink);
-  }
-  .lang-option[aria-pressed="true"]{
-    background:var(--accent);
-    color:var(--accent-ink);
-  }
-  .lang-option:focus-visible,
-  .theme-toggle:focus-visible{
-    outline:2px solid var(--poltek-blue);
-    outline-offset:2px;
-  }
-
-  *{margin:0;padding:0;box-sizing:border-box;}
-  html{scroll-behavior:smooth;}
-  ::selection{
-    background:var(--accent-soft);
-    color:var(--ink);
-  }
-
-  a{color:inherit;}
-
-  .container{
-    max-width:960px;
-    margin:0 auto;
-    padding:0 32px;
-  }
-
-  .hero{
-    background:var(--paper-dim);
-    border-bottom:1px solid var(--line);
-  }
-  .hero-inner{
-    padding:80px 0 64px;
-  }
-  h1.name{
-    font-family:'Fraunces', serif;
-    font-weight:600;
-    font-size:clamp(36px, 5.5vw, 60px);
-    line-height:1.1;
-    letter-spacing:-0.01em;
-  }
-  .role{
-    font-family:'Source Serif 4', serif;
-    font-size:clamp(17px,2vw,20px);
-    color:var(--ink-soft);
-    margin-top:16px;
-    max-width:56ch;
-  }
-
-  .stack-list{
-    margin-top:28px;
-    font-family:'Manrope', sans-serif;
-    font-size:13px;
-    font-weight:700;
-    letter-spacing:0.02em;
-    color:var(--ink-soft);
-    display:flex;
-    align-items:center;
-    flex-wrap:wrap;
-  }
-  .stack-item{
-    padding-right:16px;
-    margin-right:16px;
-    border-right:1px solid var(--line);
-    line-height:1.2;
-  }
-  .stack-item:last-child{
-    border-right:none;
-    padding-right:0;
-    margin-right:0;
-  }
-
-  section{
-    padding:72px 0;
-  }
-
-  .section-head{
-    margin-bottom:32px;
-  }
-  .section-head h2{
-    font-family:'Fraunces', serif;
-    font-weight:600;
-    font-size:clamp(24px,3vw,32px);
-  }
-
-  .skills-narrative{
-    max-width:72ch;
-    display:flex;
-    flex-direction:column;
-    gap:18px;
-    font-size:16.5px;
-    color:var(--ink-soft);
-    line-height:1.7;
-  }
-  .skills-narrative p{
-    background:var(--card);
-    border:1px solid var(--line);
-    border-radius:var(--radius-sm);
-    padding:22px 24px;
-    box-shadow:var(--shadow-sm);
-  }
-
-  .project-list{
-    display:flex;
-    flex-direction:column;
-    gap:24px;
-  }
-
-  .project{
-    display:grid;
-    grid-template-columns:64px 1fr;
-    gap:24px;
-    padding:32px;
-    background:var(--card);
-    border:1px solid var(--line);
-    border-radius:var(--radius);
-    box-shadow:var(--shadow-sm);
-    align-items:start;
-  }
-  @media (max-width:640px){
-    .project{grid-template-columns:1fr;gap:16px;padding:24px;}
-  }
-
-  .project-meta{
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    width:48px;
-    height:48px;
-    border-radius:50%;
-    background:var(--paper-dim);
-    color:var(--ink);
-    font-family:'Manrope', sans-serif;
-    font-weight:800;
-    font-size:16px;
-  }
-
-  .project-header{
-    display:flex;
-    justify-content:space-between;
-    align-items:baseline;
-    gap:16px;
-    flex-wrap:wrap;
-    margin-bottom:10px;
-  }
-  .project-body h3{
-    font-family:'Fraunces', serif;
-    font-size:21px;
-    font-weight:600;
-  }
-  .project-type{
-    font-family:'Manrope', sans-serif;
-    font-size:12px;
-    font-weight:700;
-    color:var(--ink-soft);
-    letter-spacing:0.03em;
-  }
-
-  .project-body p{
-    color:var(--ink-soft);
-    font-size:15px;
-    line-height:1.7;
-  }
-
-  .edu-card{
-    border:1px solid var(--ink);
-    background:var(--paper);
-    padding:0;
-    display:grid;
-    grid-template-columns:1fr auto;
-    align-items:stretch;
-    border-radius:var(--radius-sm);
-    overflow:hidden;
-  }
-  @media (max-width:600px){
-    .edu-card{grid-template-columns:1fr;}
-  }
-  .edu-blocks{
-    display:flex;
-    flex-direction:column;
-  }
-  .edu-block{
-    padding:24px 32px;
-    color:#FFFFFF;
-  }
-  .edu-block.campus{
-    background:var(--poltek-blue);
-  }
-  .edu-block.prodi{
-    background:var(--prodi-blue);
-  }
-  .edu-card h3{
-    font-family:'Fraunces', serif;
-    font-size:22px;
-    font-weight:600;
-  }
-  .edu-card p{
-    font-size:15px;
-    color:#FFFFFF;
-    opacity:0.92;
-  }
-  .edu-period{
-    font-family:'Manrope', sans-serif;
-    font-weight:700;
-    font-size:12px;
-    letter-spacing:0.05em;
-    text-transform:uppercase;
-    color:#FFFFFF;
-    background:var(--poltek-blue);
-    border-left:1px solid var(--ink);
-    padding:8px 20px;
-    white-space:nowrap;
-    display:flex;
-    align-items:center;
-  }
-  @media (max-width:600px){
-    .edu-period{border-left:none;border-top:1px solid var(--ink);padding:14px 24px;}
-  }
-
-  .contact{
-    background:var(--paper-dim);
-    border-top:1px solid var(--line);
-    padding:64px 0 !important;
-  }
-  .contact-inner{
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    flex-wrap:wrap;
-    gap:32px;
-  }
-  .contact h2{
-    font-family:'Fraunces', serif;
-    font-size:clamp(26px,3.8vw,36px);
-    font-weight:600;
-    max-width:16ch;
-    line-height:1.2;
-  }
-  .contact-links{
-    display:flex;
-    flex-direction:column;
-    gap:12px;
-    font-family:'Manrope', sans-serif;
-    font-weight:600;
-    font-size:14.5px;
-  }
-  .contact-links a{
-    color:var(--ink);
-    text-decoration:none;
-    transition:opacity 0.2s;
-  }
-  .contact-links a:hover{
-    opacity:0.7;
-  }
-
-  footer{
-    padding:32px 0;
-    font-family:'Manrope', sans-serif;
-    font-weight:600;
-    font-size:12.5px;
-    letter-spacing:0.02em;
-    color:var(--ink-soft);
-    display:flex;
-    justify-content:space-between;
-    flex-wrap:wrap;
-    gap:12px;
-    border-top:1px solid var(--line);
-  }
-
-  .fade-in{
-    opacity:0;
-    transform:translateY(12px);
-    transition:opacity 0.6s ease, transform 0.6s ease;
-  }
-  .fade-in.is-visible{
-    opacity:1;
-    transform:translateY(0);
-  }
-
-  @media (prefers-reduced-motion: reduce){
-    html{scroll-behavior:auto;}
-  }
-
-  @media (max-width:600px){
-    .container{padding:0 20px;}
-    .hero-inner{padding:56px 0 40px;}
-    section{padding:48px 0;}
-    .contact-inner{flex-direction:column;align-items:flex-start;}
-    footer{flex-direction:column;}
-  }
-</style>
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="./css/style.css">
 </head>
 <body>
 
-<header class="hero">
-  <div class="container hero-inner">
-    <h1 class="name">Gabriel Vivaldi Panjaitan</h1>
-    <p class="role" data-i18n="heroRole">Mahasiswa Teknologi Rekayasa Perangkat Lunak di Politeknik Negeri Batam yang berfokus membangun sistem backend, aplikasi mobile, dan integrasi IoT untuk menyelesaikan masalah operasional secara nyata.</p>
+  <!-- Skip Link -->
+  <a href="#mainContent" class="skip-link">Skip to main content</a>
 
-    <div class="stack-list">
-      <span class="stack-item">PHP / Laravel</span>
-      <span class="stack-item">Golang</span>
-      <span class="stack-item">Flutter</span>
-      <span class="stack-item">Python</span>
-      <span class="stack-item">IoT Systems</span>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container site-header-inner">
+      <a href="./" class="site-brand" data-track="brand_home">
+        <span class="brand-monogram">G</span>
+        <span class="brand-name">Gabriel Vivaldi Panjaitan</span>
+      </a>
+
+      <!-- Navigation -->
+      <nav class="site-nav" id="siteNav" aria-label="Main Navigation">
+        <ul class="nav-links">
+          <li><a href="#focus" class="nav-link" data-i18n="navFocus" data-track="nav_click" data-track-label="Skills">Skills</a></li>
+          <li><a href="#rentrac" class="nav-link" data-i18n="navRentrac" data-track="nav_click" data-track-label="RenTrac">RenTrac</a></li>
+          <li><a href="#projects" class="nav-link" data-i18n="navProjects" data-track="nav_click" data-track-label="Projects">Projects</a></li>
+          <li><a href="#journey" class="nav-link" data-i18n="navJourney" data-track="nav_click" data-track-label="Notes">Notes</a></li>
+          <li><a href="#education" class="nav-link" data-i18n="navEducation" data-track="nav_click" data-track-label="Education">Education</a></li>
+          <li><a href="#contact" class="nav-link" data-i18n="navContact" data-track="nav_click" data-track-label="Contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Controls -->
+      <div class="header-controls">
+        <div class="lang-switch" role="group" data-i18n-aria="langSwitchAria" aria-label="Select language">
+          <button type="button" data-lang-choice="en" aria-pressed="true" data-track="lang_en">EN</button>
+          <button type="button" data-lang-choice="id" aria-pressed="false" data-track="lang_id">ID</button>
+        </div>
+
+        <button type="button" class="control-btn" id="themeToggle" data-i18n-aria="themeToggleAria" aria-label="Toggle theme" data-track="theme_toggle">
+          <svg class="icon-sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <svg class="icon-moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+
+        <button type="button" class="mobile-nav-toggle" id="mobileNavToggle" aria-expanded="false" aria-controls="siteNav" aria-label="Toggle navigation menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
     </div>
-  </div>
-</header>
+  </header>
 
-<section id="skills" class="fade-in">
-  <div class="container">
-    <div class="section-head">
-      <h2 data-i18n="skillsH2">What I Can Help With</h2>
-    </div>
+  <main id="mainContent">
 
-    <div class="skills-narrative">
-      <p data-i18n="skillsP1">Proses yang masih berjalan manual dan rawan kesalahan dapat ditata ulang menjadi sistem yang lebih rapi, tercatat, dan mudah dipantau.</p>
-      <p data-i18n="skillsP2">Untuk pekerjaan yang perlu dilakukan langsung dari lapangan, tersedia aplikasi yang praktis digunakan dari ponsel, sehingga tidak perlu repot kembali ke komputer.</p>
-      <p data-i18n="skillsP3">Untuk kebutuhan yang lebih kompleks, data dari berbagai sumber dapat digabungkan untuk membantu pengambilan keputusan yang lebih tepat.</p>
-    </div>
-  </div>
-</section>
+    <!-- Hero Section -->
+    <header class="hero-section" id="hero">
+      <div class="container">
+        <div class="hero-meta" data-i18n="heroMeta">
+          Batam, Indonesia · Politeknik Negeri Batam
+        </div>
 
-<section id="projects">
-  <div class="container">
-    <div class="section-head">
-      <h2 data-i18n="projectsH2">Proyek Akademik</h2>
-    </div>
+        <h1 class="hero-title">Gabriel Vivaldi Panjaitan</h1>
+        <div class="hero-role" data-i18n="heroRole">Backend-focused Software Engineer</div>
 
-    <div class="project-list">
+        <blockquote class="hero-quote" data-i18n="heroQuote">
+          "I build reliable backend systems, design application architectures, and turn operational problems into practical software solutions."
+        </blockquote>
 
-      <div class="project fade-in">
-        <div class="project-meta">01</div>
-        <div class="project-body">
-          <div class="project-header">
-            <h3 data-i18n="p1H3">Sistem Pengelolaan Stok Gudang</h3>
-            <span class="project-type">Backend System</span>
+        <p class="hero-intro" data-i18n="heroIntro">
+          Software Engineering student at Politeknik Negeri Batam, focusing on backend development, databases, and practical web applications.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#rentrac" class="btn-primary" data-track="cta_featured_project">
+            <span data-i18n="heroCtaPrimary">View Featured Project</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+          <a href="#contact" class="btn-secondary" data-track="cta_contact">
+            <span data-i18n="heroCtaSecondary">Contact Me</span>
+          </a>
+
+          <div class="hero-links">
+            <a href="https://github.com/gabriell74" target="_blank" rel="noopener" class="text-link" data-track="github_hero" data-track-label="GitHub">
+              GitHub ↗
+            </a>
+            <a href="https://www.linkedin.com/in/gabriel-panjaitan-a36894357" target="_blank" rel="noopener" class="text-link" data-track="linkedin_hero" data-track-label="LinkedIn">
+              LinkedIn ↗
+            </a>
           </div>
-          <p data-i18n="p1Desc">Pencatatan inventaris gudang yang awalnya masih dilakukan secara manual sering menyebabkan ketidaksesuaian jumlah stok serta sulitnya menelusuri riwayat mutasi barang secara akurat. Untuk menyelesaikannya, dibangun sebuah sistem backend berbasis Laravel yang secara otomatis mencatat setiap transaksi barang masuk maupun keluar dan menyajikan ringkasan stok secara real-time. Tantangan teknis utama dalam proyek ini adalah memastikan integritas serta konsistensi data stok di tengah pemrosesan transaksi yang terjadi bersamaan agar tidak muncul selisih angka.</p>
         </div>
       </div>
+    </header>
 
-      <div class="project fade-in">
-        <div class="project-meta">02</div>
-        <div class="project-body">
-          <div class="project-header">
-            <h3 data-i18n="p2H3">Sistem Penanganan Komplain Bandara</h3>
-            <span class="project-type">Web Application</span>
+    <!-- Section 1: Technical Focus -->
+    <section class="editorial-section" id="focus">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title" data-i18n="secFocusHeading">Technical Focus</h2>
+          <p class="section-desc" data-i18n="secFocusDesc">
+            Technologies and tools I use in projects and actively work with.
+          </p>
+        </div>
+
+        <div class="focus-grid">
+          <!-- Backend Development -->
+          <article class="focus-card">
+            <h3 class="focus-title" data-i18n="focusCat1Title">Backend Development</h3>
+            <p class="focus-text" data-i18n="focusCat1Text">
+              Building APIs, handling business logic, and structuring modular server-side applications.
+            </p>
+            <div class="tech-tags">
+              <span class="tech-tag">Go</span>
+              <span class="tech-tag">PHP</span>
+              <span class="tech-tag">Laravel</span>
+              <span class="tech-tag">REST APIs</span>
+            </div>
+          </article>
+
+          <!-- Database Engineering -->
+          <article class="focus-card">
+            <h3 class="focus-title" data-i18n="focusCat2Title">Database Engineering</h3>
+            <p class="focus-text" data-i18n="focusCat2Text">
+              Designing relational schemas, ensuring data integrity, managing transactions, and indexing.
+            </p>
+            <div class="tech-tags">
+              <span class="tech-tag">PostgreSQL</span>
+              <span class="tech-tag">Database Design</span>
+              <span class="tech-tag">Data Integrity</span>
+              <span class="tech-tag">Transactions</span>
+            </div>
+          </article>
+
+          <!-- Infrastructure & Deployment -->
+          <article class="focus-card">
+            <h3 class="focus-title" data-i18n="focusCat3Title">Infrastructure & Deployment</h3>
+            <p class="focus-text" data-i18n="focusCat3Text">
+              Deploying applications with Docker, managing Linux VPS servers, setting up Nginx, and automating deployments with GitHub Actions.
+            </p>
+            <div class="tech-tags">
+              <span class="tech-tag">Docker</span>
+              <span class="tech-tag">Linux</span>
+              <span class="tech-tag">Nginx</span>
+              <span class="tech-tag">GitHub Actions</span>
+              <span class="tech-tag">CI/CD</span>
+            </div>
+          </article>
+
+          <!-- Other Technologies -->
+          <article class="focus-card">
+            <h3 class="focus-title" data-i18n="focusCat4Title">Other Technologies</h3>
+            <p class="focus-text" data-i18n="focusCat4Text">
+              Supporting technologies used for user interfaces, mobile apps, and scripts.
+            </p>
+            <div class="tech-tags">
+              <span class="tech-tag">React</span>
+              <span class="tech-tag">TypeScript</span>
+              <span class="tech-tag">Inertia.js</span>
+              <span class="tech-tag">Flutter</span>
+              <span class="tech-tag">Python</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Featured Project — RenTrac -->
+    <section class="editorial-section" id="rentrac">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title" data-i18n="secCaseHeading">Featured Project: RenTrac</h2>
+          <p class="section-desc" data-i18n="caseSubtitle">
+            Rental management and marketplace platform
+          </p>
+        </div>
+
+        <article class="case-card">
+          <div class="case-top">
+            <div class="case-headline">
+              <h3>RenTrac</h3>
+              <p class="case-subtitle" data-i18n="caseSubtitle">Rental management and marketplace platform</p>
+            </div>
+
+            <div class="case-actions">
+              <a href="https://rentrac.my.id" target="_blank" rel="noopener" class="link-button" data-track="rentrac_demo" data-track-label="rentrac.my.id">
+                <span data-i18n="caseLiveLink">Visit rentrac.my.id ↗</span>
+              </a>
+              <span class="tag-private" data-i18n="casePrivateTag">Private repository</span>
+            </div>
           </div>
-          <p data-i18n="p2Desc">Proses penanganan aduan terkait fasilitas bandara sering kali terhambat akibat alur alokasi laporan yang berbelit dan ketiadaan transparansi status penyelesaian bagi para petugas lapangan. Solusi yang dihadirkan adalah platform web penanganan aduan yang mampu mengarahkan setiap laporan masuk secara otomatis ke divisi kerja yang sesuai sekaligus menyediakan pelacakan status pekerjaan secara terbuka. Tantangan terbesar proyek ini terletak pada perancangan mekanisme rute laporan otomatis yang fleksibel dalam menyesuaikan jenis kejadian dengan ketersediaan tim operasional di lapangan.</p>
-        </div>
-      </div>
 
-      <div class="project fade-in">
-        <div class="project-meta">03</div>
-        <div class="project-body">
-          <div class="project-header">
-            <h3 data-i18n="p3H3">EcoZyne — Platform Pengolahan Sampah & Eco Enzyme</h3>
-            <span class="project-type">Fullstack · Mobile App</span>
+          <!-- Specs -->
+          <div class="case-specs">
+            <div class="case-spec-item">
+              <span class="spec-label" data-i18n="caseRoleLabel">Role</span>
+              <span class="spec-value" data-i18n="caseRoleVal">Backend & Deployment</span>
+            </div>
+            <div class="case-spec-item">
+              <span class="spec-label" data-i18n="caseStackLabel">Tech Stack</span>
+              <span class="spec-value" data-i18n="caseStackVal">Laravel, Inertia.js, React, TypeScript, PostgreSQL, Docker</span>
+            </div>
+            <div class="case-spec-item">
+              <span class="spec-label" data-i18n="caseHostLabel">Hosting</span>
+              <span class="spec-value" data-i18n="caseHostVal">Ubuntu VPS, Nginx, GitHub Actions</span>
+            </div>
           </div>
-          <p data-i18n="p3Desc">Rendahnya tingkat partisipasi masyarakat dalam memilah sampah rumah tangga serta belum tersedianya satu wadah terpadu menjadi kendala utama dalam pemanfaatan kembali limbah organik secara efisien. Proyek ini menjawab permasalahan tersebut dengan mengembangkan platform mobile ekosistem pengolahan sampah yang mengintegrasikan fitur bank sampah, pengantaran limbah, penukaran poin hadiah, monitoring proses fermentasi eco enzyme, marketplace produk olahan, hingga modul edukasi lingkungan. Tantangan utamanya adalah mengarsitekturi backend yang stabil dan efisien untuk mengelola berbagai layanan kompleks secara bersamaan, mulai dari pencatatan poin perbankan sampah hingga pengelolaan aset media produk marketplace.</p>
-        </div>
-      </div>
 
-      <div class="project fade-in">
-        <div class="project-meta">04</div>
-        <div class="project-body">
-          <div class="project-header">
-            <h3 data-i18n="p4H3">Smart Breeding — AI Selective Mating</h3>
-            <span class="project-type">Fullstack · IoT · Machine Learning</span>
+          <!-- Problem & Architecture -->
+          <div class="case-narrative">
+            <div class="narrative-block">
+              <h4 data-i18n="caseProblemHeading">Problem</h4>
+              <p data-i18n="caseProblemText">
+                Rental providers often track their inventory and reservations with manual spreadsheets. This leads to double bookings during busy periods, confusion with pickup and drop-off times across different timezones, and delayed confirmations.
+              </p>
+            </div>
+
+            <div class="narrative-block">
+              <h4 data-i18n="caseArchHeading">Architecture</h4>
+              <p data-i18n="caseArchText">
+                Built with Laravel for the backend and Inertia.js with React and TypeScript on the frontend. This setup provides the responsiveness of a single-page application while keeping routing, validation, and database queries cleanly handled on the server.
+              </p>
+            </div>
           </div>
-          <p data-i18n="p4Desc">Pemilihan pasangan perkawinan ternak domba yang masih mengandalkan perkiraan intuitif berisiko menurunkan kualitas genetik keturunan dalam jangka panjang secara signifikan. Sistem ini dikembangkan untuk memberikan rekomendasi pembibitan yang terukur dengan cara memadukan data pengawasan lingkungan secara real-time dari perangkat sensor IoT dan model prediksi machine learning berbasis Random Forest. Tantangan terbesarnya adalah mengintegrasikan aliran data mentah sensor IoT secara responsif ke dalam alur prediksi model machine learning dengan tetap menjaga tingkat akurasi serta reliabilitas hasil rekomendasi.</p>
+
+          <!-- Key Engineering Details -->
+          <h4 class="case-details-heading" data-i18n="caseDecisionsHeading">Engineering Details</h4>
+          <div class="case-points">
+            <div class="case-point-card">
+              <div class="point-title" data-i18n="caseDec1Title">Preventing Booking Conflicts</div>
+              <p class="point-desc" data-i18n="caseDec1Text">
+                Used PostgreSQL date range comparisons and row locking (SELECT ... FOR UPDATE) during the checkout process to prevent simultaneous bookings for the same item.
+              </p>
+            </div>
+
+            <div class="case-point-card">
+              <div class="point-title" data-i18n="caseDec2Title">Timezone Handling</div>
+              <p class="point-desc" data-i18n="caseDec2Text">
+                All rental dates and audit logs are stored in UTC in the database, then converted to the rental location's local time when displayed to customers and staff.
+              </p>
+            </div>
+
+            <div class="case-point-card">
+              <div class="point-title" data-i18n="caseDec3Title">Docker VPS Deployment</div>
+              <p class="point-desc" data-i18n="caseDec3Text">
+                Configured Docker Compose with Nginx, PHP-FPM, and PostgreSQL on an Ubuntu VPS. Set up SSL certificates, automated volume backups, and basic process monitoring.
+              </p>
+            </div>
+
+            <div class="case-point-card">
+              <div class="point-title" data-i18n="caseDec4Title">Automated Testing & CI/CD</div>
+              <p class="point-desc" data-i18n="caseDec4Text">
+                Set up GitHub Actions to run test suites on new commits before deploying updates to the VPS via SSH.
+              </p>
+            </div>
+          </div>
+
+          <!-- Feature Breakdown -->
+          <div class="case-status-split">
+            <div class="status-column">
+              <h5 data-i18n="caseCurrentFeatures">Current Features</h5>
+              <ul class="status-items">
+                <li data-i18n="caseF1">Inventory and availability tracking</li>
+                <li data-i18n="caseF2">Conflict-free reservation booking</li>
+                <li data-i18n="caseF3">Admin dashboard for rental providers</li>
+                <li data-i18n="caseF4">Docker deployment with automated backups</li>
+              </ul>
+            </div>
+
+            <div class="status-column">
+              <h5 data-i18n="casePlannedFeatures">Planned Features</h5>
+              <ul class="status-items">
+                <li data-i18n="caseP1">Payment gateway integration</li>
+                <li data-i18n="caseP2">Automated WhatsApp notifications</li>
+                <li data-i18n="caseP3">Mobile barcode scanner for check-in/out</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Section 3: Other Projects -->
+    <section class="editorial-section" id="projects">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title" data-i18n="secProjectsHeading">Other Projects</h2>
+          <p class="section-desc" data-i18n="secProjectsDesc">
+            Selected projects built for academic and practical work.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card">
+            <div class="project-card-header">
+              <h3 class="project-title" data-i18n="p1Title">Warehouse Inventory System</h3>
+              <div class="project-role" data-i18n="p1Role">Backend Developer</div>
+            </div>
+            <p class="project-desc" data-i18n="p1Desc">
+              A backend system for managing warehouse inventory. Logs all stock movements and uses database transactions to keep counts accurate during simultaneous transactions.
+            </p>
+            <div class="project-note">
+              <strong data-i18n="p1NoteLabel">Technical Note:</strong>
+              <span data-i18n="p1Note">Focused on data consistency and concurrency control in Laravel and PostgreSQL.</span>
+            </div>
+            <div class="tech-tags">
+              <span class="tech-tag">PHP</span>
+              <span class="tech-tag">Laravel</span>
+              <span class="tech-tag">PostgreSQL</span>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card">
+            <div class="project-card-header">
+              <h3 class="project-title" data-i18n="p2Title">Airport Complaint Management</h3>
+              <div class="project-role" data-i18n="p2Role">Backend & Routing Logic</div>
+            </div>
+            <p class="project-desc" data-i18n="p2Desc">
+              A web platform that accepts facility complaints and routes them to the appropriate maintenance teams based on complaint type and staff on duty.
+            </p>
+            <div class="project-note">
+              <strong data-i18n="p2NoteLabel">Technical Note:</strong>
+              <span data-i18n="p2Note">Implemented automated ticket assignment and status tracking in Laravel.</span>
+            </div>
+            <div class="tech-tags">
+              <span class="tech-tag">PHP</span>
+              <span class="tech-tag">Laravel</span>
+              <span class="tech-tag">MySQL</span>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card">
+            <div class="project-card-header">
+              <h3 class="project-title" data-i18n="p3Title">EcoZyne</h3>
+              <div class="project-role" data-i18n="p3Role">Backend & API Developer</div>
+            </div>
+            <p class="project-desc" data-i18n="p3Desc">
+              A mobile application and backend service for organic waste recycling, tracking eco-enzyme fermentation batches, and managing a points-based reward system.
+            </p>
+            <div class="project-note">
+              <strong data-i18n="p3NoteLabel">Technical Note:</strong>
+              <span data-i18n="p3Note">Built the REST API and reward point transaction ledger in Laravel.</span>
+            </div>
+            <div class="tech-tags">
+              <span class="tech-tag">Flutter</span>
+              <span class="tech-tag">Laravel</span>
+              <span class="tech-tag">REST API</span>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="project-card">
+            <div class="project-card-header">
+              <h3 class="project-title" data-i18n="p4Title">Smart Breeding</h3>
+              <div class="project-role" data-i18n="p4Role">Backend & IoT Integration</div>
+            </div>
+            <p class="project-desc" data-i18n="p4Desc">
+              Combines environmental sensor data with a Random Forest machine learning model to help provide data-driven sheep breeding recommendations.
+            </p>
+            <div class="project-note">
+              <strong data-i18n="p4NoteLabel">Technical Note:</strong>
+              <span data-i18n="p4Note">Handled sensor telemetry ingestion and connected the model to an inference API.</span>
+            </div>
+            <div class="tech-tags">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">Machine Learning</span>
+              <span class="tech-tag">IoT</span>
+            </div>
+          </article>
         </div>
       </div>
+    </section>
 
-    </div>
-  </div>
-</section>
-
-<section id="education" class="fade-in">
-  <div class="container">
-    <div class="section-head">
-      <h2 data-i18n="eduH2">Pendidikan</h2>
-    </div>
-
-    <div class="edu-card">
-      <div class="edu-blocks">
-        <div class="edu-block campus">
-          <h3>Politeknik Negeri Batam</h3>
+    <!-- Section 4: Engineering Notes -->
+    <section class="editorial-section" id="journey">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title" data-i18n="secJourneyHeading">Engineering Notes</h2>
+          <p class="section-desc" data-i18n="secJourneyDesc">
+            Technical topics and concepts I am currently exploring.
+          </p>
         </div>
-        <div class="edu-block prodi">
-          <p data-i18n="eduProdi">Program Studi Teknologi Rekayasa Perangkat Lunak</p>
+
+        <div class="notes-list">
+          <article class="note-entry">
+            <div class="note-topic" data-i18n="j1Topic">Go</div>
+            <div class="note-content">
+              <h3 class="note-title" data-i18n="j1Title">Go & Concurrency</h3>
+              <p class="note-text" data-i18n="j1Text">
+                Learning Go's goroutines, channels, and context packages to build lightweight, fast backend services.
+              </p>
+            </div>
+          </article>
+
+          <article class="note-entry">
+            <div class="note-topic" data-i18n="j2Topic">Databases</div>
+            <div class="note-content">
+              <h3 class="note-title" data-i18n="j2Title">PostgreSQL & Query Optimization</h3>
+              <p class="note-text" data-i18n="j2Text">
+                Studying index structures (B-Tree, GIN), understanding query execution with EXPLAIN, and working with transaction isolation levels.
+              </p>
+            </div>
+          </article>
+
+          <article class="note-entry">
+            <div class="note-topic" data-i18n="j3Topic">Infrastructure</div>
+            <div class="note-content">
+              <h3 class="note-title" data-i18n="j3Title">Linux & Docker</h3>
+              <p class="note-text" data-i18n="j3Text">
+                Managing Ubuntu VPS servers, setting up multi-container Docker environments, configuring Nginx, and automating deployments.
+              </p>
+            </div>
+          </article>
+
+          <article class="note-entry">
+            <div class="note-topic" data-i18n="j4Topic">Software Design</div>
+            <div class="note-content">
+              <h3 class="note-title" data-i18n="j4Title">Application Architecture</h3>
+              <p class="note-text" data-i18n="j4Text">
+                Writing maintainable code by keeping business logic separate from framework details and adding automated tests for core workflows.
+              </p>
+            </div>
+          </article>
         </div>
       </div>
-      <div class="edu-period" data-i18n="eduPeriod">2024 — Sekarang</div>
+    </section>
+
+    <!-- Section 5: Education -->
+    <section class="editorial-section" id="education">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title" data-i18n="secEduHeading">Education</h2>
+        </div>
+
+        <div class="edu-box">
+          <div class="edu-info">
+            <h3 data-i18n="eduInstitution">Politeknik Negeri Batam</h3>
+            <div class="edu-major" data-i18n="eduMajor">Teknologi Rekayasa Perangkat Lunak (Software Engineering)</div>
+            <p class="edu-summary" data-i18n="eduSummary">
+              Undergraduate study focusing on software engineering, database design, computer networks, and algorithms.
+            </p>
+          </div>
+          <div class="edu-years" data-i18n="eduYears">2024 — Present</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6: Contact -->
+    <section class="contact-section" id="contact">
+      <div class="container contact-inner">
+        <div class="contact-intro">
+          <h2 class="contact-title" data-i18n="secContactHeading">Let's discuss a project or collaboration.</h2>
+          <p class="contact-desc" data-i18n="contactText">
+            Feel free to reach out for questions, discussions, or opportunities.
+          </p>
+        </div>
+
+        <div class="contact-links">
+          <!-- Email -->
+          <div class="contact-item">
+            <span class="contact-label" data-i18n="emailLabel">Email</span>
+            <div class="contact-item-action">
+              <a href="mailto:gabrielvivaldi07@email.com" class="contact-link" data-track="email_click" data-track-label="gabrielvivaldi07@email.com">gabrielvivaldi07@email.com</a>
+              <button type="button" class="control-btn" id="copyEmailBtn" data-track="copy_email" data-i18n="copyEmail">Copy</button>
+            </div>
+          </div>
+
+          <!-- GitHub -->
+          <div class="contact-item">
+            <span class="contact-label" data-i18n="githubLabel">GitHub</span>
+            <div class="contact-item-action">
+              <a href="https://github.com/gabriell74" target="_blank" rel="noopener" class="contact-link" data-track="github_contact" data-track-label="github.com/gabriell74">github.com/gabriell74 ↗</a>
+            </div>
+          </div>
+
+          <!-- LinkedIn -->
+          <div class="contact-item">
+            <span class="contact-label" data-i18n="linkedinLabel">LinkedIn</span>
+            <div class="contact-item-action">
+              <a href="https://www.linkedin.com/in/gabriel-panjaitan-a36894357" target="_blank" rel="noopener" class="contact-link" data-track="linkedin_contact" data-track-label="linkedin.com/in/gabriel-panjaitan">linkedin.com/in/gabriel-panjaitan ↗</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <div class="footer-left" data-i18n="footerText">
+        Gabriel Vivaldi Panjaitan
+      </div>
+      <div>
+        2026
+      </div>
     </div>
-  </div>
-</section>
+  </footer>
 
-<section id="contact" class="contact fade-in">
-  <div class="container contact-inner">
-    <h2 data-i18n="contactH2">Mari berdiskusi untuk proyek atau kolaborasi.</h2>
-    <div class="contact-links">
-      <a href="mailto:gabrielvivaldi07@email.com">gabrielvivaldi07@email.com</a>
-      <a href="https://github.com/gabriell74" target="_blank" rel="noopener">github.com/gabriell74</a>
-      <a href="https://www.linkedin.com/in/gabriel-panjaitan-a36894357" target="_blank" rel="noopener">linkedin.com/in/gabrielvivaldi</a>
-    </div>
-  </div>
-</section>
+  <!-- Cloudflare Web Analytics -->
+  <script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "cd9db8faba404e7c9ea2d9fbadcbced8"}'></script>
+  <!-- End Cloudflare Web Analytics -->
 
-<footer class="container">
-  <span>© 2026 Gabriel Vivaldi Panjaitan</span>
-  <span data-i18n="footerTagline">Politeknik Negeri Batam — Teknologi Rekayasa Perangkat Lunak</span>
-</footer>
+  <!-- Main JavaScript -->
+  <script src="./js/main.js"></script>
 
-<button class="theme-toggle" id="themeToggle" data-i18n-aria="themeToggleAria" aria-label="Ganti tema">
-  <svg class="icon-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg>
-  <svg class="icon-moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z"></path></svg>
-</button>
-
-<div class="lang-toggle" id="langToggle" role="group" data-i18n-aria="langToggleAria" aria-label="Language switch">
-  <button class="lang-option" data-lang="en" aria-pressed="false">EN</button>
-  <button class="lang-option" data-lang="id" aria-pressed="true">ID</button>
-</div>
-
-<script>
-  /* Theme toggle with LIGHT mode as DEFAULT */
-  (function() {
-    const toggleBtn = document.getElementById('themeToggle');
-    const isDarkMode = localStorage.getItem('theme') === 'dark';
-
-    function updateTheme(isDark) {
-      if (isDark) {
-        document.body.classList.add('dark');
-        localStorage.setItem('theme', 'dark');
-      } else {
-        document.body.classList.remove('dark');
-        localStorage.setItem('theme', 'light');
-      }
-    }
-
-    if (isDarkMode) {
-      updateTheme(true);
-    } else {
-      updateTheme(false);
-    }
-
-    toggleBtn.addEventListener('click', function() {
-      const willBeDark = !document.body.classList.contains('dark');
-      updateTheme(willBeDark);
-    });
-  })();
-
-  /* Scroll Observer */
-  (function() {
-    const fadeEls = document.querySelectorAll('.fade-in');
-    if (!('IntersectionObserver' in window)) {
-      fadeEls.forEach(el => el.classList.add('is-visible'));
-      return;
-    }
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('is-visible');
-          observer.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
-
-    fadeEls.forEach(el => observer.observe(el));
-  })();
-
-  /* Multilingual Support (ID/EN) */
-  (function() {
-    const translations = {
-      en: {
-        heroRole: "Software Engineering student at Politeknik Negeri Batam focused on building backend systems, mobile apps, and IoT integrations to solve real operational problems.",
-        skillsH2: "What I Can Help With",
-        skillsP1: "Manual, error-prone processes can be reworked into systems that are tidier, properly logged, and easy to monitor.",
-        skillsP2: "For work that needs to happen right in the field, there's a mobile app built to be practical from a phone, so there's no need to head back to a computer.",
-        skillsP3: "For more complex needs, data from multiple sources can be combined to support better, more accurate decisions.",
-        projectsH2: "Academic Projects",
-        p1H3: "Warehouse Inventory Management System",
-        p1Desc: "Warehouse inventory tracking previously managed manually often resulted in stock discrepancies and difficulty tracing item movement histories accurately. To address this, a Laravel-based backend system was built to automatically record every incoming and outgoing transaction while serving real-time stock summaries. The primary technical challenge involved ensuring data consistency across concurrent transactions to prevent stock discrepancies.",
-        p2H3: "Airport Complaint Handling System",
-        p2Desc: "Airport facility complaint resolution was frequently delayed due to convoluted report routing and a lack of transparent status tracking for ground staff. The delivered solution was a web complaint platform capable of routing incoming reports directly to assigned operational teams while offering clear progress tracking. The key engineering challenge was establishing a flexible automated routing mechanism capable of matching incident types with real-time field staff availability.",
-        p3H3: "EcoZyne — Waste & Eco Enzyme Ecosystem",
-        p3Desc: "Low public engagement in household waste sorting alongside the lack of a unified platform presented major obstacles to efficient organic waste reuse. This project tackled the issue by developing an integrated mobile ecosystem featuring waste banking, pickup requests, reward points redemption, eco enzyme fermentation monitoring, a product marketplace, and environmental education. The main challenge was architecting a resilient backend capable of concurrently handling complex services ranging from waste banking points to marketplace product media assets.",
-        p4H3: "Smart Breeding — AI Selective Mating",
-        p4Desc: "Relying on intuitive judgment for sheep breeding selection posed long-term risks of degrading offspring genetic quality. This system was engineered to deliver measurable breeding recommendations by pairing real-time IoT environmental sensor streams with Random Forest machine learning models. The biggest challenge was responsively integrating raw IoT sensor data into the machine learning prediction pipeline while maintaining high accuracy and recommendation reliability.",
-        eduH2: "Education",
-        eduProdi: "Software Engineering Study Program",
-        eduPeriod: "2024 — Present",
-        contactH2: "Let's discuss a project or collaboration.",
-        footerTagline: "Politeknik Negeri Batam — Software Engineering",
-        themeToggleAria: "Toggle theme",
-        langToggleAria: "Language switch",
-        metaTitle: "Gabriel Vivaldi Panjaitan",
-        metaDescription: "Gabriel Vivaldi Panjaitan — Software Engineering student at Politeknik Negeri Batam.",
-        ogDescription: "Software Engineering student at Politeknik Negeri Batam: Backend, Mobile, and IoT development."
-      },
-      id: {
-        heroRole: "Mahasiswa Teknologi Rekayasa Perangkat Lunak di Politeknik Negeri Batam yang berfokus membangun sistem backend, aplikasi mobile, dan integrasi IoT untuk menyelesaikan masalah operasional secara nyata.",
-        skillsH2: "Apa yang Bisa Dibantu",
-        skillsP1: "Proses yang masih berjalan manual dan rawan kesalahan dapat ditata ulang menjadi sistem yang lebih rapi, tercatat, dan mudah dipantau.",
-        skillsP2: "Untuk pekerjaan yang perlu dilakukan langsung dari lapangan, tersedia aplikasi yang praktis digunakan dari ponsel, sehingga tidak perlu repot kembali ke komputer.",
-        skillsP3: "Untuk kebutuhan yang lebih kompleks, data dari berbagai sumber dapat digabungkan untuk membantu pengambilan keputusan yang lebih tepat.",
-        projectsH2: "Proyek Akademik",
-        p1H3: "Sistem Pengelolaan Stok Gudang",
-        p1Desc: "Pencatatan inventaris gudang yang awalnya masih dilakukan secara manual sering menyebabkan ketidaksesuaian jumlah stok serta sulitnya menelusuri riwayat mutasi barang secara akurat. Untuk menyelesaikannya, dibangun sebuah sistem backend berbasis Laravel yang secara otomatis mencatat setiap transaksi barang masuk maupun keluar dan menyajikan ringkasan stok secara real-time. Tantangan teknis utama dalam proyek ini adalah memastikan integritas serta konsistensi data stok di tengah pemrosesan transaksi yang terjadi bersamaan agar tidak muncul selisih angka.",
-        p2H3: "Sistem Penanganan Komplain Bandara",
-        p2Desc: "Proses penanganan aduan terkait fasilitas bandara sering kali terhambat akibat alur alokasi laporan yang berbelit dan ketiadaan transparansi status penyelesaian bagi para petugas lapangan. Solusi yang dihadirkan adalah platform web penanganan aduan yang mampu mengarahkan setiap laporan masuk secara otomatis ke divisi kerja yang sesuai sekaligus menyediakan pelacakan status pekerjaan secara terbuka. Tantangan terbesar proyek ini terletak pada perancangan mekanisme rute laporan otomatis yang fleksibel dalam menyesuaikan jenis kejadian dengan ketersediaan tim operasional di lapangan.",
-        p3H3: "EcoZyne — Platform Pengolahan Sampah & Eco Enzyme",
-        p3Desc: "Rendahnya tingkat partisipasi masyarakat dalam memilah sampah rumah tangga serta belum tersedianya satu wadah terpadu menjadi kendala utama dalam pemanfaatan kembali limbah organik secara efisien. Proyek ini menjawab permasalahan tersebut dengan mengembangkan platform mobile ekosistem pengolahan sampah yang mengintegrasikan fitur bank sampah, pengantaran limbah, penukaran poin hadiah, monitoring proses fermentasi eco enzyme, marketplace produk olahan, hingga modul edukasi lingkungan. Tantangan utamanya adalah mengarsitekturi backend yang stabil dan efisien untuk mengelola berbagai layanan kompleks secara bersamaan, mulai dari pencatatan poin perbankan sampah hingga pengelolaan aset media produk marketplace.",
-        p4H3: "Smart Breeding — AI Selective Mating",
-        p4Desc: "Pemilihan pasangan perkawinan ternak domba yang masih mengandalkan perkiraan intuitif berisiko menurunkan kualitas genetik keturunan dalam jangka panjang secara signifikan. Sistem ini dikembangkan untuk memberikan rekomendasi pembibitan yang terukur dengan cara memadukan data pengawasan lingkungan secara real-time dari perangkat sensor IoT dan model prediksi machine learning berbasis Random Forest. Tantangan terbesarnya adalah mengintegrasikan aliran data mentah sensor IoT secara responsif ke dalam alur prediksi model machine learning dengan tetap menjaga tingkat akurasi serta reliabilitas hasil rekomendasi.",
-        eduH2: "Pendidikan",
-        eduProdi: "Program Studi Teknologi Rekayasa Perangkat Lunak",
-        eduPeriod: "2024 — Sekarang",
-        contactH2: "Mari berdiskusi untuk proyek atau kolaborasi.",
-        footerTagline: "Politeknik Negeri Batam — Teknologi Rekayasa Perangkat Lunak",
-        themeToggleAria: "Ganti tema",
-        langToggleAria: "Ganti bahasa",
-        metaTitle: "Gabriel Vivaldi Panjaitan",
-        metaDescription: "Gabriel Vivaldi Panjaitan, mahasiswa Teknologi Rekayasa Perangkat Lunak Politeknik Negeri Batam.",
-        ogDescription: "Mahasiswa Teknologi Rekayasa Perangkat Lunak Politeknik Negeri Batam: Backend, Mobile, dan IoT."
-      }
-    };
-
-    const textEls = document.querySelectorAll('[data-i18n]');
-    const ariaEls = document.querySelectorAll('[data-i18n-aria]');
-    const langButtons = document.querySelectorAll('.lang-option');
-    const metaTitleEl = document.getElementById('metaTitle');
-    const metaDescEl = document.getElementById('metaDescription');
-    const ogTitleEl = document.getElementById('ogTitle');
-    const ogDescEl = document.getElementById('ogDescription');
-    const twitterTitleEl = document.getElementById('twitterTitle');
-    const twitterDescEl = document.getElementById('twitterDescription');
-
-    function applyLang(lang) {
-      const dict = translations[lang] || translations.id;
-
-      textEls.forEach(el => {
-        const key = el.getAttribute('data-i18n');
-        if (dict[key]) el.textContent = dict[key];
-      });
-
-      ariaEls.forEach(el => {
-        const key = el.getAttribute('data-i18n-aria');
-        if (dict[key]) el.setAttribute('aria-label', dict[key]);
-      });
-
-      langButtons.forEach(btn => {
-        btn.setAttribute('aria-pressed', btn.getAttribute('data-lang') === lang ? 'true' : 'false');
-      });
-
-      document.documentElement.lang = lang;
-      if (metaTitleEl) metaTitleEl.textContent = dict.metaTitle;
-      if (ogTitleEl) ogTitleEl.setAttribute('content', dict.metaTitle);
-      if (twitterTitleEl) twitterTitleEl.setAttribute('content', dict.metaTitle);
-      if (metaDescEl) metaDescEl.setAttribute('content', dict.metaDescription);
-      if (ogDescEl) ogDescEl.setAttribute('content', dict.ogDescription);
-      if (twitterDescEl) twitterDescEl.setAttribute('content', dict.ogDescription);
-
-      localStorage.setItem('lang', lang);
-    }
-
-    const savedLang = localStorage.getItem('lang');
-    const initialLang = savedLang === 'en' ? 'en' : 'id';
-    applyLang(initialLang);
-
-    langButtons.forEach(btn => {
-      btn.addEventListener('click', function() {
-        applyLang(btn.getAttribute('data-lang'));
-      });
-    });
-  })();
-</script>
 </body>
 </html>

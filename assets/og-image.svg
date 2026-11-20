@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#0E1012"/>
+  <rect x="48" y="48" width="1104" height="534" rx="4" fill="none" stroke="#2B2E33" stroke-width="1"/>
+  
+  <!-- Header Bar -->
+  <text x="88" y="100" font-family="'Manrope', -apple-system, sans-serif" font-size="14" font-weight="700" letter-spacing="1.5" fill="#858A93">GABRIEL VIVALDI PANJAITAN</text>
+  <text x="1112" y="100" font-family="'JetBrains Mono', monospace" font-size="13" font-weight="500" fill="#858A93" text-anchor="end">gabriell74.github.io/port</text>
+  
+  <line x1="48" y1="130" x2="1152" y2="130" stroke="#2B2E33" stroke-width="1"/>
+
+  <!-- Main Title & Positioning -->
+  <text x="88" y="245" font-family="'Fraunces', Georgia, serif" font-size="56" font-weight="600" fill="#ECECED">Gabriel Vivaldi Panjaitan</text>
+  <text x="88" y="298" font-family="'Manrope', -apple-system, sans-serif" font-size="20" font-weight="700" letter-spacing="0.5" fill="#989EA8">BACKEND-FOCUSED SOFTWARE ENGINEER</text>
+  
+  <text x="88" y="375" font-family="'Source Serif 4', Georgia, serif" font-size="22" font-weight="400" fill="#C5C9D1">
+    I build reliable backend systems, design application architectures,
+  </text>
+  <text x="88" y="412" font-family="'Source Serif 4', Georgia, serif" font-size="22" font-weight="400" fill="#C5C9D1">
+    and turn operational problems into practical software solutions.
+  </text>
+  
+  <line x1="48" y1="490" x2="1152" y2="490" stroke="#2B2E33" stroke-width="1"/>
+
+  <!-- Bottom Details -->
+  <text x="88" y="534" font-family="'JetBrains Mono', monospace" font-size="14" fill="#858A93">Backend, Databases, and Web Infrastructure</text>
+  <text x="1112" y="534" font-family="'Manrope', -apple-system, sans-serif" font-size="14" font-weight="600" fill="#858A93" text-anchor="end">Politeknik Negeri Batam</text>
+</svg>
